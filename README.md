@@ -18,7 +18,7 @@ Virtualenv
 
 🧩 Instalación del entorno local
 1️⃣ Clonar el repositorio
-  git clone https://github.com/yf01-web/Integraservicios.git
+  git clone https://github.com/YeisonAFarfanP/Integraservicios.git
   cd Integraservicios
   
 2️⃣ Crear un entorno virtual
